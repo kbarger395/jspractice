@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Sun and Moon</title>
+    <link rel="stylesheet" type="text/css" href="jsstyles.css"> 
+</head>
+
+<body>
+
+    <script>
+        var current = new Date();
+        var day_night = current.getHours();
+
+        if (day_night <= 12) {
+            document.write("<img class='timepic' src='images/sun.png'>");
+        } else {
+            document.write("<img class='timepic' src='images/moon.png'>");
+        }
+    </script>
+
+</body>
+</html>
